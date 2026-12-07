@@ -5,7 +5,7 @@
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
 
 * Time: Thursday 9:30am – 12:15pm
-* Venue: ELB 304
+* Venue: ELB 204
 
 **2027 Spring**
 
